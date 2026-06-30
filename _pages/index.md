@@ -6,14 +6,31 @@ permalink: /
 author_profile: true
 ---
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Thomas O'Leary-Roseberry",
+  "jobTitle": "Assistant Professor of Mathematics",
+  "worksFor": {
+    "@type": "CollegeOrUniversity",
+    "name": "The Ohio State University",
+    "url": "https://www.osu.edu"
+  },
+  "url": "https://tomoleary.github.io",
+  "sameAs": [
+    "https://scholar.google.com/citations?user=tEvw5mgAAAAJ",
+    "https://math.osu.edu/people/oleary-roseberry.1",
+    "https://www.linkedin.com/in/tomor",
+    "https://github.com/tomoleary"
+  ]
+}
+</script>
+
 <img src="/assets/images/tom_headshot.jpg" width="380px" alt="Thomas O'Leary-Roseberry" align="right" style="display:block;margin-bottom:25px;margin-left:auto;margin-right:auto;padding-left: 25px;padding-right: 25px;" z-index="1" />
 <p style="text-align: justify">
 <a href="https://math.osu.edu/people/oleary-roseberry.1/" style="color:black">I am an Assistant Professor</a> in the Department of Mathematics at The Ohio State University.
 </p>
-
-<b> I am currently recruiting! </b>
-Please take a look [here](/group/) if you are interested in working with me.
-
 
  <!-- Research Associate in the OPTIMUS Center of the Oden Institute at The University of Texas at Austin. -->
 <p style="text-align: justify">
@@ -45,7 +62,4 @@ My research is funded by the National Science Foundation through the following a
 **[NSF OAC Award 2313033](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2313033)&nbsp;&nbsp;2023&ndash;2026**&nbsp;&nbsp; The Best of Both Worlds: Deep Neural Operators as Preconditioners for Physics-Based Forward and Inverse Problems (PI Omar Ghattas, Co-PI Thomas O'Leary-Roseberry) **$600,000**
 
 **[NSF DMS Award 2324643](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2324643)&nbsp;&nbsp;2023&ndash;2026**&nbsp;&nbsp; Co-Design of Neural Operators and Stochastic Optimization Algorithms for Learning Surrogates for PDE- Constrained Optimization Under Uncertainty (PI Raghu Bollapragada, Co-PIs Omar Ghattas and Thomas O'Leary-Roseberry) **$499,792** -->
-
-
-
 

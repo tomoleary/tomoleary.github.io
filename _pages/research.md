@@ -43,7 +43,7 @@ This approach concentrates the Hessian error asymptotically, leading to local su
 |           | Stochastic                                           | Finite-sum                                           |
 |-----------|------------------------------------------------------|------------------------------------------------------|
 | [Na et al.](https://link.springer.com/article/10.1007/s10107-022-01913-5) | $$\mathcal{O}\left(\sqrt{\frac{\log k}{k}}\right) $$ | $$\mathcal{O}\left(\sqrt{\frac{\log k}{k}}\right) $$ |
-| [Our preprint](https://www.arxiv.org/abs/2408.07268) | $$\mathcal{O}\left(\frac{1}{\sqrt{k}}\right) $$      | $$\mathcal{O}\left(\frac{1}{k}\right) $$             |
+| Our work | [$$\mathcal{O}\left(\frac{1}{\sqrt{k}}\right) $$](https://www.arxiv.org/abs/2408.07268) | [$$\mathcal{O}\left(\frac{1}{k}\right) $$](https://link.springer.com/article/10.1007/s10107-026-02354-0) |
 
 In our work we allow for gradient inexactness using subsampled gradients where the sample sizes are chosen adaptively ensuring asymptotic exactness.
 
@@ -77,5 +77,3 @@ For example, we seek to characterize the  properties of elastic solids from stat
 #### Bending up
 
 <img src="/assets/images/longhorn_bending2.gif" width="800" height="300" alt="" align="center" style="margin-bottom:1px;margin-top:1px;margin-left:auto;margin-right:auto;padding-left:auto;padding-right:auto;" />
-
-

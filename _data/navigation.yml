@@ -2,15 +2,11 @@
 main:
   - title: "Home" 
     url: /
-  - title: "Group"
-    url: /group/
-  - title: "DINO"
-    url: /dino/
   - title: "Research"
     url: /research/
+  - title: "DINO"
+    url: /dino/
   - title: "Publications"
     url: /publications/
   - title: "Software"
     url: /software/
-  # - title: "CV"
-  #   url: /CV/

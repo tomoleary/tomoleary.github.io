@@ -13,19 +13,27 @@ toc_icon: "gear"
 
 ## Preprints
 
+| **Shape Derivative-Informed Neural Operators with Application to Risk-Averse Shape Optimization,** <br> _Xindi Gong, Dingcheng Luo, Thomas O'Leary-Roseberry, Ruanui Nicholson and Omar Ghattas_ <br> Submitted [[preprint](https://arxiv.org/abs/2603.03211)] |
+
+| **Performance of Neural and Polynomial Operator Surrogates,** <br> _Josephine Westermann, Benno Huber, Thomas O'Leary-Roseberry and Jakob Zech_ <br> Submitted [[preprint](https://arxiv.org/abs/2604.00689)] |
+
+| **Derivative-Informed Fourier Neural Operator: Universal Approximation and Applications to PDE-Constrained Optimization,** <br> _Boyuan Yao, Dingcheng Luo, Lianghao Cao, Nikola Kovachki, Thomas O'Leary-Roseberry and Omar Ghattas_ <br> Submitted [[preprint](https://arxiv.org/abs/2512.14086)] |
+
 | **Dimension reduction for derivative-informed operator learning: An analysis of approximation errors,** <br> _Dingcheng Luo, Thomas O'Leary-Roseberry, Peng Chen, Omar Ghattas_ <br> In review at *Journal of Machine Learning Research* [[preprint](https://arxiv.org/abs/2504.08730)] | 
-
-| **Verification and Validation for Trustworthy Scientific Machine Learning,** <br> _John Jakeman, Lorena Barba, Joaquim R. R. A. Martins, Thomas O'Leary-Roseberry_ <br> In review at *Machine Learning: Science and Technology* [[preprint](https://arxiv.org/abs/2502.15496)] | 
-
-| **LazyDINO: Fast, Scalable, and Efficiently Amortized Bayesian Inversion via Structure-Exploiting and Surrogate-Drive Measure Transport,** <br> _Lianghao Cao, Joshua Chen, Michael Brennan, Thomas O'Leary-Roseberry, Youssef Marzouk and Omar Ghattas_ <br> In review at *Journal of Machine Learning Research* [[preprint](https://arxiv.org/abs/2411.12726)] |
-
-| **Fast Finite-Sum Optimization via Cyclically-Sampled Hessian Averaging Methods,** <br> _Thomas O'Leary-Roseberry and Raghu Bollapragada_ <br>  In review at *Mathematical Programming* [[see technical report](https://www.arxiv.org/abs/2408.07268)] |
 
 
 | <img src="/assets/images/longhorn_compression.gif" width="800" height="300" alt="" align="center" style="margin-bottom:1px;margin-top:1px;margin-left:auto;margin-right:auto;padding-left:auto;padding-right:auto;" /> | **Inference of Heterogeneous Material Properties via Infinite-Dimensional Integrated DIC** <br> _Joseph Kirchhoff, Dingcheng Luo, Thomas O'Leary-Roseberry and Omar Ghattas_ <br> In review at *Journal of Computational Physics* [[preprint](https://arxiv.org/abs/2408.10217)] |
 
 
 ## Journal Articles
+
+| **Inverse Mapping for Airfoil Optimization Using Multifidelity Reduced-Order Neural Networks** <br> _Xiaosong Du, Joaquim R. R. A. Martins and Thomas O'Leary-Roseberry_ <br> *Journal of Aircraft* (2026) [[Journal of Aircraft paper](https://arc.aiaa.org/doi/abs/10.2514/1.C038635)] |
+
+| **Fast Finite-Sum Optimization via Cyclically-Sampled Hessian Averaging Methods** <br> _Thomas O'Leary-Roseberry and Raghu Bollapragada_ <br> *Mathematical Programming* (2026) [[MP Paper](https://link.springer.com/article/10.1007/s10107-026-02354-0)] |
+
+| **LazyDINO: Fast, Scalable, and Efficiently Amortized Bayesian Inversion via Structure-Exploiting and Surrogate-Driven Measure Transport** <br> _Lianghao Cao, Joshua Chen, Michael Brennan, Thomas O'Leary-Roseberry, Youssef Marzouk and Omar Ghattas_ <br> *Journal of Machine Learning Research* (2026) [[JMLR Paper](https://www.jmlr.org/papers/v27/25-0858.html)] |
+
+| **Verification and Validation for Trustworthy Scientific Machine Learning** <br> _John Jakeman, Lorena Barba, Joaquim R. R. A. Martins, Thomas O'Leary-Roseberry_ <br> *Machine Learning: Science and Technology* (2026) [[MLST Paper](https://iopscience.iop.org/article/10.1088/2632-2153/ae59ec)] | 
 
 | <img src="/assets/images/v_controlled_2.png" width="800" height="300" alt="" align="center" style="margin-bottom:10px;margin-top:10px;margin-left:auto;margin-right:auto;padding-left:auto;padding-right:auto;" /> | **Efficient PDE-constrained optimization under high-dimensional uncertainty using derivative-informed neural operators** <br> _Dingcheng Luo, Thomas O'Leary-Roseberry, Peng Chen and Omar Ghattas_ <br> *SIAM Journal on Scientific Computing* (2025) [[SISC Paper](https://epubs.siam.org/doi/abs/10.1137/23M157956X)] |
 
@@ -64,6 +72,8 @@ toc_icon: "gear"
 
 ## Conference Proceedings
 
+| **Neural Operator-Enabled Aerodynamic Load Estimation for Hypersonics** <br> _Julie Pham, Patrick J. Blonigan, Thomas O'Leary-Roseberry, Omar Ghattas and Karen E. Willcox_ <br> *AIAA SciTech Forum 2026* [[SciTech paper](https://arc.aiaa.org/doi/10.2514/6.2026-1210)] |
+
 | **Improving neural network efficiency with multifidelity and dimensionality reduction techniques** <br> _Vignesh Sella, Thomas O'Leary-Roseberry, Xiaosong Du, Mengwu Guo, Joaquim R. R. A. Martins,  Omar Ghattas, Karen Willcox and Anirban Chaudhuri_ <br> *AIAA SciTech Forum 2025* [[SciTech paper](https://arc.aiaa.org/doi/abs/10.2514/6.2025-2807)] |
 
 | **Learning optimal aerodynamic designs through multi-fidelity reduced-dimensional neural networks** <br> _Xiaosong Du, Joaquim R. R. A. Martins, Thomas O'Leary-Roseberry, Anirban Chaudhuri, Omar Ghattas and Karen Willcox_ <br> *AIAA SciTech Forum 2023* [[SciTech paper](https://arc.aiaa.org/doi/10.2514/6.2023-0334)] |
@@ -82,4 +92,3 @@ toc_icon: "gear"
 ## PhD Thesis
 
 | **Efficient and dimension independent methods for neural network surrogate construction and training** <br> _PhD Dissertation, The University of Texas at Austin (2020)_ [[link](https://repositories.lib.utexas.edu/items/53c3b97d-0961-4143-99b4-07d9a8319f19)] |
-
