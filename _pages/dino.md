@@ -52,15 +52,47 @@ Many tasks regarding the decision support of complex physical systems can
 
 Such tasks include Bayesian inference, stochastic optimization (including optimal design and optimal control), and optimal experimental design. DINOs are uniquely suitable to these tasks as they control not only the operator approximation error but also its derivative(s). These lead to more accurate approximations of optimization gradients and stationary points.
 
+For PDE-constrained optimization, this connection is direct: the objective depends on the PDE solution through a composition, so the chain rule makes optimization errors depend on both the surrogate state error and surrogate derivative error. By training in the DINO loss, one controls the operator and Jacobian errors needed to control gradients, stationary points, and, in appropriate settings, optimal values and optimizers.
+
+For example, consider a reduced PDE-constrained optimization problem
+
+$$ \min_m f(m) = F(u(m)) \quad \text{such that} \quad R(u,m)=0, $$
+
+and let $$m^\star$$ be the true minimizer and $$m^\dagger$$ the minimizer obtained with a DINO surrogate $$u_w$$. Schematically, the chain rule gives
+
+$$
+\begin{aligned}
+\|\nabla f(m^\dagger) - \nabla f(m^\star)\|^2
+&\lesssim \|u(m) - u_w(m)\|^2 \\
+&\quad + \|\mathcal{D}u(m) - \mathcal{D}u_w(m)\|^2.
+\end{aligned}
+$$
+
+Assuming local strong convexity near $$m^\star$$, this further controls the optimizer and optimality gap:
+
+$$
+\begin{aligned}
+\|m^\dagger - m^\star\|^2
+&\lesssim f(m^\dagger) - f(m^\star) \\
+&\lesssim \|\nabla f(m^\dagger) - \nabla f(m^\star)\|^2 \\
+&\lesssim \|u(m) - u_w(m)\|^2 \\
+&\quad + \|\mathcal{D}u(m) - \mathcal{D}u_w(m)\|^2.
+\end{aligned}
+$$
+
+<img src="/assets/images/optgap.png" width="800" alt="Schematic optimality gap between true and surrogate objectives" align="center" style="margin-bottom:1px;margin-top:1px;margin-left:auto;margin-right:auto;padding-left:auto;padding-right:auto;" />
+
+Versions of this argument are made precise for inverse problems in Theorem 5 and Corollary 6 of our [LazyDINO paper](https://www.jmlr.org/papers/volume27/25-0858/25-0858.pdf), for PDE-constrained optimization under uncertainty in Proposition 3.1 of our [SISC paper](https://epubs.siam.org/doi/abs/10.1137/23M157956X?journalCode=sjoce3), for shape optimization in Theorem 2.1, Proposition 2.2, and Theorems 3.1 and 3.2 of our [shape DINO preprint](https://arxiv.org/pdf/2603.03211), and for generic neural-operator-approximated deterministic optimization problems in Propositions 2.1 and 2.2 of our [DIFNO preprint](https://arxiv.org/pdf/2512.14086).
+
 
 ### DINOs for Bayesian Inference
 
-Please see our [preprint](https://arxiv.org/abs/2403.08220) on efficient Markov chain Monte Carlo, led by my collaborator [Lianghao Cao](https://www.lianghaocao.com/home).
+Results along these lines have been established for inverse problems, including our [geometric MCMC paper](https://www.jmlr.org/papers/volume26/24-0745/24-0745.pdf) and [LazyDINO paper](https://www.jmlr.org/papers/v27/25-0858.html), led by my collaborator [Lianghao Cao](https://www.lianghaocao.com/home).
 
 
 ### DINOS for PDE-constrained Optimization Under Uncertainty
 
-Please see our [preprint](https://arxiv.org/abs/2305.20053) on efficient PDE-constrained optimization under uncertainty, led by my collaborator [Dingcheng Luo](https://oden.utexas.edu/people/directory/Dingcheng-Luo/). We compare DINOs against conventional $$L^2_\mu$$ neural operators (NO) and reference PDE solver based benchmark. Generally our results demonstrate that DINOs are $$10\times$$ more accurate than NO and $$10 \times$$ more sample efficient than reference PDE solver-based implementations when only amortized over one risk-averse optimization problem. When amortizing over many the benefits of DINO increase substantially. 
+Please see our [SISC paper](https://epubs.siam.org/doi/abs/10.1137/23M157956X) on efficient PDE-constrained optimization under uncertainty, led by my collaborator [Dingcheng Luo](https://oden.utexas.edu/people/directory/Dingcheng-Luo/), and our [shape DINO preprint](https://arxiv.org/abs/2603.03211). We compare DINOs against conventional $$L^2_\mu$$ neural operators (NO) and reference PDE solver based benchmark. Generally our results demonstrate that DINOs are $$10\times$$ more accurate than NO and $$10 \times$$ more sample efficient than reference PDE solver-based implementations when only amortized over one risk-averse optimization problem. When amortizing over many the benefits of DINO increase substantially. 
 
 
 DINOs are able to control viscous flow fields with expensive-to-estimate risk measures ([CVaR](https://en.wikipedia.org/wiki/Expected_shortfall)) at $$\mathcal{O}(10^7)$$ online speedup, with little loss of accuracy. 
@@ -81,10 +113,3 @@ Through our NSF RISE grant, with collaborators Thorsten Becker, Simone Puel and 
 <img src="/assets/images/3D_mesh_Japan_1.png" width="800" height="300" alt="" align="center" style="margin-bottom:1px;margin-top:1px;margin-left:auto;margin-right:auto;padding-left:auto;padding-right:auto;" />
 
 #### Image credit to my collaborator Simone Puel.
-
-
-### Collaboration
-
-My collaborators on DINO-related topics include [Nick Alger](https://oden.utexas.edu/people/directory/Nick-Alger/), [Thorsten Becker](https://www-udc.ig.utexas.edu/external/becker/), [Michael Brennan](https://michaelcbrennan.com/), [Lianghao Cao](https://www.lianghaocao.com/home), [Joshua Chen](https://oden.utexas.edu/people/directory/Joshua-Chen/), [Peng Chen](https://faculty.cc.gatech.edu/~pchen402/), [Blake Christierson](https://oden.utexas.edu/people/directory/Blake-Christierson/), [Omar Ghattas](https://users.oden.utexas.edu/~omar/), [Xindi Gong](https://oden.utexas.edu/people/directory/Xindi-Gong/), [Nikola Kovachki](https://kovachki.github.io/), [Dingcheng Luo](https://oden.utexas.edu/people/directory/Dingcheng-Luo/), [Youssef Marzouk](https://aeroastro.mit.edu/people/youssef-m-marzouk/), [Simone Puel](https://www.linkedin.com/in/simonepuel/?locale=en_US), [Umberto Villa](https://uvilla.github.io/), Josephine Westermann, [Boyuan (John) Yao](https://oden.utexas.edu/people/directory/Boyuan-(John)-Yao/), [Jakob Zech](https://jakobzech.com/) and [Ziheng (Marshall) Zhang](https://oden.utexas.edu/people/directory/Ziheng-Zhang/). 
-
-
