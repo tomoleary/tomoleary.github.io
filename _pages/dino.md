@@ -1,5 +1,7 @@
 ---
 title: "Derivative-Informed Neural Operators"
+description: "Derivative-informed neural operators (DINOs) and derivative-informed operator learning for parametric PDEs, Bayesian inverse problems, and PDE-constrained optimization."
+excerpt: "Derivative-informed neural operators (DINOs) and derivative-informed operator learning for parametric PDEs, Bayesian inverse problems, and PDE-constrained optimization."
 layout: single
 sitemap: true
 permalink: /dino/
@@ -14,6 +16,8 @@ toc_icon: "gear"
 </p>
 
 [Check out a short GitHub tutorial here!](https://github.com/dinoSciML/dino_tutorial)
+
+Derivative-informed neural operators (DINOs) are a framework for derivative-informed operator learning, with applications to parametric PDEs, Bayesian inverse problems, and PDE-constrained optimization.
 
 ### Conventional neural operator training
 Neural operators are neural network surrogates for maps on function spaces, where the neural network parametrization is *independent* of a specific numerical discretization of the target map. Neural operators often arise as surrogates for parametric PDE maps. Neural operators are typically trained in the $$L^2_\mu$$ parametric Bochner space.
