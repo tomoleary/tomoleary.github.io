@@ -58,7 +58,7 @@ For example, consider a reduced PDE-constrained optimization problem
 
 $$ \min_m f(m) = F(u(m)) \quad \text{such that} \quad R(u,m)=0, $$
 
-and let $$m^\star$$ be the true minimizer and $$m^\dagger$$ the minimizer obtained with a DINO surrogate $$u_w$$. Schematically, the chain rule gives
+and let $$m^\star$$ be the true minimizer and $$m^\dagger$$ the minimizer obtained with a surrogate $$u_w$$. Schematically, the chain rule gives
 
 $$
 \begin{aligned}
@@ -82,6 +82,8 @@ $$
 
 <img src="/assets/images/optgap.png" width="800" alt="Schematic optimality gap between true and surrogate objectives" align="center" style="margin-bottom:1px;margin-top:1px;margin-left:auto;margin-right:auto;padding-left:auto;padding-right:auto;" />
 
+These bounds illustrate the need to control operator errors for surrogate derivatives as well as for their outputs.
+
 Versions of this argument are made precise for inverse problems in Theorem 5 and Corollary 6 of our [LazyDINO paper](https://www.jmlr.org/papers/volume27/25-0858/25-0858.pdf), for PDE-constrained optimization under uncertainty in Proposition 3.1 of our [SISC paper](https://epubs.siam.org/doi/abs/10.1137/23M157956X?journalCode=sjoce3), for shape optimization in Theorem 2.1, Proposition 2.2, and Theorems 3.1 and 3.2 of our [shape DINO preprint](https://arxiv.org/pdf/2603.03211), and for generic neural-operator-approximated deterministic optimization problems in Propositions 2.1 and 2.2 of our [DIFNO preprint](https://arxiv.org/pdf/2512.14086).
 
 
@@ -92,7 +94,7 @@ Results along these lines have been established for inverse problems, including 
 
 ### DINOS for PDE-constrained Optimization Under Uncertainty
 
-Please see our [SISC paper](https://epubs.siam.org/doi/abs/10.1137/23M157956X) on efficient PDE-constrained optimization under uncertainty, led by my collaborator [Dingcheng Luo](https://oden.utexas.edu/people/directory/Dingcheng-Luo/), and our [shape DINO preprint](https://arxiv.org/abs/2603.03211). We compare DINOs against conventional $$L^2_\mu$$ neural operators (NO) and reference PDE solver based benchmark. Generally our results demonstrate that DINOs are $$10\times$$ more accurate than NO and $$10 \times$$ more sample efficient than reference PDE solver-based implementations when only amortized over one risk-averse optimization problem. When amortizing over many the benefits of DINO increase substantially. 
+Please see our [SISC paper](https://epubs.siam.org/doi/abs/10.1137/23M157956X) on efficient PDE-constrained optimization under uncertainty, led by my collaborator [Dingcheng Luo](https://dc-luo.github.io/), and our [shape DINO preprint](https://arxiv.org/abs/2603.03211). We compare DINOs against conventional $$L^2_\mu$$ neural operators (NO) and reference PDE solver based benchmark. Generally our results demonstrate that DINOs are $$10\times$$ more accurate than NO and $$10 \times$$ more sample efficient than reference PDE solver-based implementations when only amortized over one risk-averse optimization problem. When amortizing over many the benefits of DINO increase substantially. 
 
 
 DINOs are able to control viscous flow fields with expensive-to-estimate risk measures ([CVaR](https://en.wikipedia.org/wiki/Expected_shortfall)) at $$\mathcal{O}(10^7)$$ online speedup, with little loss of accuracy. 
