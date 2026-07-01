@@ -88,7 +88,12 @@ $$
 
 These bounds illustrate the need to control operator errors for surrogate derivatives as well as for their outputs.
 
-Versions of this argument are made precise for inverse problems in Theorem 5 and Corollary 6 of our [LazyDINO paper](https://www.jmlr.org/papers/volume27/25-0858/25-0858.pdf), for PDE-constrained optimization under uncertainty in Proposition 3.1 of our [SISC paper](https://epubs.siam.org/doi/abs/10.1137/23M157956X?journalCode=sjoce3), for shape optimization in Theorem 2.1, Proposition 2.2, and Theorems 3.1 and 3.2 of our [shape DINO preprint](https://arxiv.org/pdf/2603.03211), and for generic neural-operator-approximated deterministic optimization problems in Propositions 2.1 and 2.2 of our [DIFNO preprint](https://arxiv.org/pdf/2512.14086).
+Versions of this argument are made precise in the following results:
+
+- Theorem 5 and Corollary 6 of our [LazyDINO paper](https://www.jmlr.org/papers/volume27/25-0858/25-0858.pdf) for inverse problems.
+- Proposition 3.1 of our [SISC paper](https://epubs.siam.org/doi/abs/10.1137/23M157956X?journalCode=sjoce3) for PDE-constrained optimization under uncertainty.
+- Theorem 2.1, Proposition 2.2, and Theorems 3.1 and 3.2 of our [shape DINO preprint](https://arxiv.org/pdf/2603.03211) for shape optimization.
+- Propositions 2.1 and 2.2 of our [DIFNO preprint](https://arxiv.org/pdf/2512.14086) for generic neural-operator-approximated deterministic optimization problems.
 
 
 ### DINOs for Bayesian Inference

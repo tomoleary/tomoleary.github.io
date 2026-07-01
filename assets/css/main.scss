@@ -22,3 +22,136 @@ html {
     font-size: 20px; // change to whatever
   }
 }
+
+.publication-entry {
+  margin: 0;
+  padding: 0.5em 0;
+  border-bottom: 1px solid mix(#000, $border-color, 25%);
+  font-family: $global-font-family;
+  font-size: 0.82rem;
+
+  p,
+  .publication-citation {
+    font-size: inherit;
+  }
+
+  > p:first-child,
+  .publication-citation > p:first-child {
+    display: inline;
+    margin: 0;
+  }
+}
+
+.publication-entry--with-image {
+  display: grid;
+  grid-template-columns: minmax(14rem, 0.55fr) 1fr;
+  gap: 1rem;
+  align-items: center;
+
+  @include breakpoint(max-width $small) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.publication-thumb img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.bibtex-details {
+  display: inline;
+  margin-left: 0.25rem;
+}
+
+.bibtex-panel-toggle {
+  color: $text-color;
+}
+
+.bibtex-panel-toggle span {
+  color: $link-color;
+  text-decoration: underline;
+}
+
+.bibtex-panel {
+  grid-column: 1 / -1;
+  font-size: inherit;
+}
+
+.bibtex-details > summary {
+  display: inline;
+  color: $text-color;
+  cursor: pointer;
+  font-size: inherit;
+}
+
+.bibtex-details > summary span {
+  color: $link-color;
+  text-decoration: underline;
+}
+
+.bibtex-details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.bibtex-details > summary::marker {
+  content: "";
+}
+
+.bibtex-details pre,
+.bibtex-details .highlight,
+.bibtex-details code,
+.bibtex-panel pre,
+.bibtex-panel .highlight,
+.bibtex-panel code {
+  font-size: 0.68rem;
+  line-height: 1.35;
+}
+
+.bibtex-details pre,
+.bibtex-details .highlight,
+.bibtex-panel pre,
+.bibtex-panel .highlight {
+  display: block;
+  margin: 0.5rem 0 0;
+}
+
+.home-intro {
+  width: 100%;
+  overflow: hidden;
+}
+
+.home-intro-text {
+  min-width: 0;
+}
+
+.home-profile-photo {
+  float: right;
+  width: 340px !important;
+  max-width: 45vw !important;
+  height: auto;
+  display: block;
+  margin: 0 0 1rem 1rem !important;
+  padding-left: 0;
+}
+
+@media (max-width: 768px) {
+  .home-intro {
+    overflow: visible;
+  }
+
+  .home-intro-text {
+    width: 100%;
+  }
+
+  .home-profile-photo {
+    float: none;
+    width: 220px !important;
+    max-width: 82vw !important;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 1rem;
+    margin-top: 0.5rem;
+    padding-left: 0;
+  }
+}
