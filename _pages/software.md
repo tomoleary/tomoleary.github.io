@@ -13,8 +13,17 @@ toc_icon: "gear"
 
 </p>
 
-A large part of my work involves the creation of new software tools to continue the development of methods for inference, prediction and optimization of complex system. I delineate some of these software projects that I am involved in below.
+A large part of my work involves the creation of new software tools to continue the development of methods for inference, prediction and optimization of complex systems. I delineate some of these software projects that I am involved in below.
 
+## Tutorials
+
+### [operator_learning_intro](https://github.com/dinoSciML/operator_learning_intro)
+
+operator_learning_intro is a tutorial repository introducing neural operators and operator learning for scientific machine learning. It collects approachable examples and teaching materials for learning the basic ideas behind data-driven approximation of maps between function spaces.
+
+*This tutorial is a bit of a stub now, I hope to expand it substantially soon*
+
+## Research Software
 
 ### [hippylib](https://github.com/hippylib/hippylib)
 
@@ -34,3 +43,19 @@ SOUPy is a Python package for stochastic PDE-constrained optimization under high
 ### [hessianaveraging](https://github.com/tomoleary/hessianaveraging)
 
 hessianaveraging implements Hessian-averaged Newton methods for stochastic and finite-sum optimization in JAX. The code accompanies our work on Hessian averaging and adaptive gradient sampling for efficient second-order optimization.
+
+## Hobby Projects
+
+### [alphaflow](https://github.com/tomoleary/alphaflow)
+
+AlphaFlow is a computational art and PDE visualization project for word-shaped cutout domains. It builds letter-void meshes with Gmsh, solves flow, elasticity, and Helmholtz examples with FEniCSx, and renders high-resolution geometry-aware visualizations with PyVista.
+
+<div class="software-gallery">
+  <img src="/assets/images/alphaflow_flow.png" alt="AlphaFlow flow visualization" />
+  <img src="/assets/images/alphaflow_elasticity.png" alt="AlphaFlow elasticity visualization" />
+  <img src="/assets/images/alphaflow_helmholtz.png" alt="AlphaFlow Helmholtz visualization" />
+</div>
+
+### [MGPAncestry](https://github.com/tomoleary/MGPAncestry)
+
+MGPAncestry builds advisor-ancestry graphs from the Mathematics Genealogy Project. It scrapes and caches advisor lineages, exports reusable graph data, and renders DOT, PNG, PDF, or SVG ancestry diagrams with highlighted paths and shared ancestors.

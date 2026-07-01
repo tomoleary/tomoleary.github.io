@@ -53,11 +53,13 @@ author_profile: true
 ## Current Research Funding
 My research is funded by the National Science Foundation through the following awards.
 
+<div class="funding-grid" markdown="1">
 [NSF RISE Award 2425922](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2425922)
 
 [NSF OAC Award 2313033](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2313033)
 
-[NSF DMS Award 2324643](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2324643).
+[NSF DMS Award 2324643](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2324643)
+</div>
 
 
 <!-- **[NSF RISE Award 2425922](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2425922)&nbsp;&nbsp;2024&ndash;2027**&nbsp;&nbsp; A Bayesian Inference Framework for Learning Earthquake Cycle Deformation Processes Across Scales via Novel Neural Operators (PI Omar Ghattas, Co-PIs Thorsten Becker and Thomas O'Leary-Roseberry) **$832,277**

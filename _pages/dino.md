@@ -15,7 +15,7 @@ toc_icon: "gear"
 
 </p>
 
-[Check out a short GitHub tutorial here!](https://github.com/dinoSciML/dino_tutorial)
+[Check out a short GitHub tutorial here!](https://github.com/dinoSciML/operator_learning_intro)
 
 Derivative-informed neural operators (DINOs) are a framework for derivative-informed operator learning, with applications to parametric PDEs, Bayesian inverse problems, and PDE-constrained optimization.
 
