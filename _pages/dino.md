@@ -17,10 +17,10 @@ toc_icon: "gear"
 
 [Check out a short GitHub tutorial here!](https://github.com/dinoSciML/operator_learning_intro)
 
-Derivative-informed neural operators (DINOs) are a framework for derivative-informed operator learning, with applications to parametric PDEs, Bayesian inverse problems, and PDE-constrained optimization.
+Derivative-informed operator learning enriches operator approximation with derivative information, improving accuracy and sample efficiency for maps between function spaces. This idea applies broadly to scientific maps whose derivatives are informative or efficiently available, including maps defined by simulators, optimization problems, inverse problems, and dynamical or PDE models. Derivative-informed neural operators (DINOs) instantiate this principle with neural operators.
 
 ### Conventional neural operator training
-Neural operators are neural network surrogates for maps on function spaces, where the neural network parametrization is *independent* of a specific numerical discretization of the target map. Neural operators often arise as surrogates for parametric PDE maps. Neural operators are typically trained in the $$L^2_\mu$$ parametric Bochner space.
+Neural operators are neural network surrogates for maps on function spaces, where the neural network parametrization is *independent* of a specific numerical discretization of the target map. They are useful whenever the object being learned is an operator rather than a finite-dimensional vector-to-vector map; parametric PDE solution maps are a central example. Neural operators are typically trained in the $$L^2_\mu$$ parametric Bochner space.
 
 $$\min_w \mathbb{E}_{m \sim \mu}\left[\|u(m) - u_w(m)\|^2_{\mathcal{U}} \right]$$
 
@@ -38,11 +38,11 @@ The key issue for DINO is to devise representations of the neural operator and t
 
 ### Improved generalization per unit compute
 
-Derivatives (e.g., Jacobians) of implicitly defined functions can often be computed and compressed at a significantly lower cost when compared to the function itself. Consider an implicitly defined parametric PDE map in a strong residual form.
+Derivatives (e.g., Jacobians) of operator maps can often be computed, approximated, or compressed at a significantly lower cost when compared to the function output itself. This happens in many settings, including implicit models, adjoint-enabled simulators, and time-stepping methods. As a concrete example, consider an implicitly defined parametric PDE map in a strong residual form.
 
 $$ m \mapsto u(m) \quad \text{such that} \quad R(u,m) = 0 $$
 
-Then the derivative can be computed efficiently as follows.
+By the implicit function theorem, differentiating the residual equation gives a linearized PDE solve for the derivative. In this setting, the derivative can be computed efficiently as follows.
 
 $$\mathcal{D}u(m) = - \left[\frac{\partial R (u,m)}{\partial u}\right]^{-1}\frac{\partial R(u,m)}{\partial m} $$
 
