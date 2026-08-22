@@ -1,7 +1,7 @@
 ---
-title: "Derivative-Informed Neural Operators"
-description: "Derivative-informed neural operators (DINOs) and derivative-informed operator learning for parametric PDEs, Bayesian inverse problems, and PDE-constrained optimization."
-excerpt: "Derivative-informed neural operators (DINOs) and derivative-informed operator learning for parametric PDEs, Bayesian inverse problems, and PDE-constrained optimization."
+title: "DINO: Derivative-Informed Neural Operators"
+description: "DINO and derivative-informed operator learning for scientific machine learning, inverse problems, optimization, dynamical models, and PDEs."
+excerpt: "DINO and derivative-informed operator learning for scientific machine learning, inverse problems, optimization, dynamical models, and PDEs."
 layout: single
 sitemap: true
 permalink: /dino/
