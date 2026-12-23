@@ -84,7 +84,7 @@ author:
   avatar           : "/assets/images/tom_headshot.jpg" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
   bio              : "Computational Mathematician | Optimization, Simulation and Operator Learning."
   location         : "Columbus, Ohio"
-  email            : "oleary-roseberry.1@osu.edu"
+  email            : "tomor@math.osu.edu"
   uri              :
   bitbucket        :
   codepen          :
@@ -139,6 +139,7 @@ exclude:
   - Rakefile
   - README
   - tmp
+  - resume_cleanup
   - /docs # ignore Minimal Mistakes /docs
   - /test # ignore Minimal Mistakes /test
 keep_files:

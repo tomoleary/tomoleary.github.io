@@ -1,5 +1,6 @@
 ---
 title: "About"
+description: "Thomas O'Leary-Roseberry, Assistant Professor of Mathematics at Ohio State, studies derivative-informed operator learning, inverse problems, and optimization."
 layout: archive
 sitemap: true
 permalink: /
@@ -10,7 +11,9 @@ author_profile: true
 {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "{{ '/' | absolute_url }}#person",
   "name": "Thomas O'Leary-Roseberry",
+  "knowsAbout": ["Derivative-informed operator learning (DIOL)", "Derivative-informed neural operators (DINOs)", "Inverse problems", "Stochastic optimization"],
   "jobTitle": "Assistant Professor of Mathematics",
   "worksFor": {
     "@type": "CollegeOrUniversity",
@@ -31,35 +34,31 @@ author_profile: true
   <img src="/assets/images/tom_headshot.jpg" class="home-profile-photo" alt="Thomas O'Leary-Roseberry" width="220" />
   <div class="home-intro-text">
     <p style="text-align: justify">
-    <a href="https://math.osu.edu/people/oleary-roseberry.1/" style="color:black">I am an Assistant Professor</a> in the Department of Mathematics at The Ohio State University.
+    I am an <a href="https://math.osu.edu/people/oleary-roseberry.1/" style="color:black">Assistant Professor of Mathematics</a> at The Ohio State University.
     </p>
 
-    <!-- Research Associate in the OPTIMUS Center of the Oden Institute at The University of Texas at Austin. -->
     <p style="text-align: justify">
-    I work on numerical methods for the inference, prediction, and optimal design and control of complex physical systems. Of particular interest are systems mathematically modeled by parametrized partial differential equations (PDEs).
-    My work blends numerical analysis, machine learning, and mechanistic modeling to create state-of-the-art algorithms to optimize and support decision making regarding complex systems with high-dimensional uncertainty. 
+    I combine numerical analysis, machine learning, and physical modeling to develop methods for inference, prediction, optimal design, and control. My work on <a href="/research/#derivative-informed-neural-operators">derivative-informed operator learning</a> focuses on systems governed by partial differential equations with high-dimensional uncertainty.
     </p>
 
-    <!-- https://math.osu.edu/people/oleary-roseberry.1 -->
     <p style="text-align: justify">
-    <b> Short Bio: </b> I completed my PhD in Computational Science, Engineering, and Mathematics at The University of Texas at Austin <a href="https://www.oden.utexas.edu/" style="color:black">Oden Institute for Computational Engineering & Sciences</a> under the supervision of <a href="https://users.oden.utexas.edu/~omar/" style="color:black">Omar Ghattas</a> and the co-supervision of <a href="https://heimbach.wordpress.com/" style="color:black">Patrick Heimbach</a>. 
-    Before that I completed degrees in Engineering Mechanics and Mathematics at the University of Wisconsin--Madison.
+    I earned my PhD in Computational Science, Engineering, and Mathematics at the <a href="https://www.oden.utexas.edu/" style="color:black">Oden Institute</a> at The University of Texas at Austin, advised by <a href="https://users.oden.utexas.edu/~omar/" style="color:black">Omar Ghattas</a> and <a href="https://heimbach.wordpress.com/" style="color:black">Patrick Heimbach</a>. I previously studied Engineering Mechanics and Mathematics at the University of Wisconsin&ndash;Madison.
     </p>
   </div>
 </div>
 
+## News
 
+- **Spring 2027** &middot; I'll be co-teaching [MATH 8610](https://math.osu.edu/courses/math-8610): Variational and Geometric Methods in Optimization with Wonjun Lee at Ohio State.
+- **December 2026** &middot; I'm hiring a Visiting Assistant Professor in operator learning and computational mathematics at Ohio State, starting August 15, 2027. [View the ad on MathJobs](https://www.mathjobs.org/jobs/list/29761) or [apply through Ohio State](https://osu.wd1.myworkdayjobs.com/OSUCareers/job/Columbus-Campus/Visiting-Assistant-Professor_R164869).
+- **September 2026** &middot; I received an AFOSR Young Investigator Research Program (YIP) award for *Decision-Oriented Operator Learning for the Optimization and Inference of Complex Systems Modeled by PDEs*.
 
 ## Current Research Funding
-My research is funded by the National Science Foundation through the following awards.
 
-<div class="funding-grid" markdown="1">
-[NSF RISE Award 2425922](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2425922)
-
-[NSF OAC Award 2313033](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2313033)
-
-[NSF DMS Award 2324643](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2324643)
-</div>
+- Air Force Office of Scientific Research (AFOSR) YIP (2026&ndash;2029)
+- [NSF RISE 2425922](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2425922) (2024&ndash;2027)
+- [NSF OAC 2313033](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2313033) (2023&ndash;2027)
+- [NSF DMS 2324643](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2324643) (2023&ndash;2027)
 
 
 <!-- **[NSF RISE Award 2425922](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2425922)&nbsp;&nbsp;2024&ndash;2027**&nbsp;&nbsp; A Bayesian Inference Framework for Learning Earthquake Cycle Deformation Processes Across Scales via Novel Neural Operators (PI Omar Ghattas, Co-PIs Thorsten Becker and Thomas O'Leary-Roseberry) **$832,277**

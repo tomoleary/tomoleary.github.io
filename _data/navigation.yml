@@ -4,9 +4,9 @@ main:
     url: /
   - title: "Research"
     url: /research/
-  - title: "DINO"
-    url: /dino/
   - title: "Publications"
     url: /publications/
+  - title: "Group"
+    url: /group/
   - title: "Software"
     url: /software/

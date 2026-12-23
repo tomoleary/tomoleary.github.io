@@ -23,7 +23,77 @@ html {
   }
 }
 
+.research-page .page,
+.publications-page .page {
+  padding-right: 0;
+
+  .page__inner-wrap {
+    max-width: 48rem;
+  }
+}
+
+.diol-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.9em;
+}
+
+.research-topic :is(h2, h3) {
+  scroll-margin-top: 1rem;
+}
+
+.research-topic {
+  border-bottom: 1px solid $border-color;
+  display: flow-root;
+  scroll-margin-top: 1rem;
+
+  > summary {
+    display: block;
+    list-style: none;
+    color: $primary-color;
+    padding: 0.85em 0;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  > summary::-webkit-details-marker {
+    display: none;
+  }
+
+  > summary:hover, > summary:focus-visible {
+    text-decoration: underline;
+  }
+}
+
+.research-page .page__content {
+  img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  img[align="right"] {
+    max-width: 45%;
+    margin: 0 0 1rem 1rem;
+
+    @media (max-width: 768px) {
+      float: none;
+      max-width: 100%;
+      margin: 1rem auto;
+    }
+  }
+
+  table, .MathJax_Display, .MJXc-display, mjx-container[display="true"] {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+}
+
 .publication-entry {
+  overflow-wrap: anywhere;
   margin: 0;
   padding: 0.5em 0;
   border-bottom: 1px solid mix(#000, $border-color, 25%);
@@ -44,12 +114,12 @@ html {
 
 .publication-entry--with-image {
   display: grid;
-  grid-template-columns: minmax(14rem, 0.55fr) 1fr;
+  grid-template-columns: minmax(14rem, 0.55fr) minmax(0, 1fr);
   gap: 1rem;
   align-items: center;
 
   @include breakpoint(max-width $small) {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -75,6 +145,7 @@ html {
 
 .bibtex-panel {
   grid-column: 1 / -1;
+  min-width: 0;
   font-size: inherit;
 }
 
@@ -169,28 +240,8 @@ html {
   height: auto;
 }
 
-.funding-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.75rem;
-  margin: 0.75rem 0 1.5rem;
-}
-
-.funding-grid p {
-  margin: 0;
-}
-
-.funding-grid a {
-  display: block;
-  line-height: 1.25;
-}
-
 @media (max-width: 768px) {
   .software-gallery {
-    grid-template-columns: 1fr;
-  }
-
-  .funding-grid {
     grid-template-columns: 1fr;
   }
 }

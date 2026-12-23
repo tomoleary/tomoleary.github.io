@@ -4,14 +4,69 @@ layout: single
 sitemap: true
 permalink: /publications/
 author_profile: true
-toc: true
-toc_label: "Category"
-toc_icon: "gear"
+classes: publications-page
 ---
 
 <!-- Please see my [Google Scholar](https://scholar.google.com/citations?user=tEvw5mgAAAAJ&hl=en) for the most up to date information. -->
 
 ## Preprints
+
+<div class="publication-entry" markdown="1">
+**AMOR: Adaptive Modal Operator Refinement for Operator Learning on Arbitrary Meshes and Irregular 3D Geometries,** <br> _David Voderholzer, Leonard Vetter and Thomas O'Leary-Roseberry_ <br> Submitted [[preprint](https://arxiv.org/abs/2610.37485)]
+<details class="bibtex-details" markdown="1">
+<summary>[<span>BibTeX</span>]</summary>
+
+```bibtex
+@misc{voderholzer2026amor,
+  title="{AMOR}: Adaptive Modal Operator Refinement for Operator Learning on Arbitrary Meshes and Irregular {3D} Geometries",
+  author={Voderholzer, David and Vetter, Leonard and O'Leary-Roseberry, Thomas},
+  year={2026},
+  eprint={2610.37485},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/abs/2610.37485}
+}
+```
+
+</details>
+</div>
+
+<div class="publication-entry" markdown="1">
+**Structure-Preserving Dimension Reduction and Surrogates for Partially Linear Bayesian Inverse Problems,** <br> _Ziheng Zhang, Dingcheng Luo, Thomas O'Leary-Roseberry, Umberto Villa and Omar Ghattas_ <br> [[preprint](https://arxiv.org/abs/2610.30306)]
+<details class="bibtex-details" markdown="1">
+<summary>[<span>BibTeX</span>]</summary>
+
+```bibtex
+@misc{zhang2026structure,
+  title={Structure-Preserving Dimension Reduction and Surrogates for Partially Linear Bayesian Inverse Problems},
+  author={Zhang, Ziheng and Luo, Dingcheng and O'Leary-Roseberry, Thomas and Villa, Umberto and Ghattas, Omar},
+  year={2026},
+  eprint={2610.30306},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/abs/2610.30306}
+}
+```
+
+</details>
+</div>
+
+<div class="publication-entry" markdown="1">
+**Real-time inverse solutions via neural matrix operators,** <br> _Julie Pham, Thomas O'Leary-Roseberry, Omar Ghattas and Karen Willcox_ <br> [[preprint](https://arxiv.org/abs/2608.24833)]
+<details class="bibtex-details" markdown="1">
+<summary>[<span>BibTeX</span>]</summary>
+
+```bibtex
+@misc{pham2026realtime,
+  title={Real-time inverse solutions via neural matrix operators},
+  author={Pham, Julie and O'Leary-Roseberry, Thomas and Ghattas, Omar and Willcox, Karen},
+  year={2026},
+  eprint={2608.24833},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/abs/2608.24833}
+}
+```
+
+</details>
+</div>
 
 <div class="publication-entry publication-entry--with-image" markdown="1">
 <div class="publication-thumb" markdown="1">
@@ -74,51 +129,53 @@ toc_icon: "gear"
 </details>
 </div>
 
+## Journal Articles
+
+<div id="integrated-dic" class="publication-entry publication-entry--with-image" markdown="1">
+<div class="publication-thumb" markdown="1">
+<img src="/assets/images/longhorn_compression.gif" width="800" height="300" alt="" align="center" style="margin-bottom:1px;margin-top:1px;margin-left:auto;margin-right:auto;padding-left:auto;padding-right:auto;" />
+</div>
+<div class="publication-citation" markdown="1">
+**Inference of Heterogeneous Material Properties via Infinite-Dimensional Integrated DIC** <br> _Joseph Kirchhoff, Dingcheng Luo, Thomas O'Leary-Roseberry and Omar Ghattas_ <br> *Journal of Computational Physics* (2027) [[JCP Paper](https://doi.org/10.1016/j.jcp.2026.115468)] <a href="#bibtex-kirchhoff2024" class="bibtex-panel-toggle" data-bibtex-toggle="bibtex-kirchhoff2024">[<span>BibTeX</span>]</a>
+</div>
+<div class="bibtex-panel" id="bibtex-kirchhoff2024" hidden markdown="1">
+
+```bibtex
+@article{kirchhoff2027inference,
+  title={Inference of Heterogeneous Material Properties via Infinite-Dimensional Integrated DIC},
+  author={Kirchhoff, Joseph and Luo, Dingcheng and O'Leary-Roseberry, Thomas and Ghattas, Omar},
+  journal={Journal of Computational Physics},
+  year={2027},
+  volume={569},
+  pages={115468},
+  doi={10.1016/j.jcp.2026.115468},
+  url={https://doi.org/10.1016/j.jcp.2026.115468}
+}
+```
+
+</div>
+</div>
+
 <div class="publication-entry" markdown="1">
-**Dimension reduction for derivative-informed operator learning: An analysis of approximation errors,** <br> _Dingcheng Luo, Thomas O'Leary-Roseberry, Peng Chen, Omar Ghattas_ <br> In review at *Journal of Machine Learning Research* [[preprint](https://arxiv.org/abs/2504.08730)]
+**Dimension reduction for derivative-informed operator learning: An analysis of approximation errors** <br> _Dingcheng Luo, Thomas O'Leary-Roseberry, Peng Chen and Omar Ghattas_ <br> *Journal of Machine Learning Research* (2026) [[JMLR Paper](https://www.jmlr.org/papers/v27/25-1861.html)]
 <details class="bibtex-details" markdown="1">
 <summary>[<span>BibTeX</span>]</summary>
 
 ```bibtex
-@misc{luo2025dimension,
+@article{luo2026dimension,
   title={Dimension Reduction for Derivative-Informed Operator Learning: An Analysis of Approximation Errors},
   author={Luo, Dingcheng and O'Leary-Roseberry, Thomas and Chen, Peng and Ghattas, Omar},
-  year={2025},
-  eprint={2504.08730},
-  archivePrefix={arXiv},
-  url={https://arxiv.org/abs/2504.08730}
+  journal={Journal of Machine Learning Research},
+  year={2026},
+  volume={27},
+  number={182},
+  pages={1--94},
+  url={https://www.jmlr.org/papers/v27/25-1861.html}
 }
 ```
 
 </details>
 </div>
-
-
-<div class="publication-entry publication-entry--with-image" markdown="1">
-<div class="publication-thumb" markdown="1">
-<img src="/assets/images/longhorn_compression.gif" width="800" height="300" alt="" align="center" style="margin-bottom:1px;margin-top:1px;margin-left:auto;margin-right:auto;padding-left:auto;padding-right:auto;" />
-</div>
-<div class="publication-citation" markdown="1">
-**Inference of Heterogeneous Material Properties via Infinite-Dimensional Integrated DIC** <br> _Joseph Kirchhoff, Dingcheng Luo, Thomas O'Leary-Roseberry and Omar Ghattas_ <br> In review at *Journal of Computational Physics* [[preprint](https://arxiv.org/abs/2408.10217)] <a href="#bibtex-kirchhoff2024" class="bibtex-panel-toggle" data-bibtex-toggle="bibtex-kirchhoff2024">[<span>BibTeX</span>]</a>
-</div>
-<div class="bibtex-panel" id="bibtex-kirchhoff2024" hidden markdown="1">
-
-```bibtex
-@misc{kirchhoff2024inference,
-  title={Inference of Heterogeneous Material Properties via Infinite-Dimensional Integrated DIC},
-  author={Kirchhoff, Joseph and Luo, Dingcheng and O'Leary-Roseberry, Thomas and Ghattas, Omar},
-  year={2024},
-  eprint={2408.10217},
-  archivePrefix={arXiv},
-  url={https://arxiv.org/abs/2408.10217}
-}
-```
-
-</div>
-</div>
-
-
-## Journal Articles
 
 <div class="publication-entry" markdown="1">
 **Inverse Mapping for Airfoil Optimization Using Multifidelity Reduced-Order Neural Networks** <br> _Xiaosong Du, Joaquim R. R. A. Martins and Thomas O'Leary-Roseberry_ <br> *Journal of Aircraft* (2026) [[Journal of Aircraft paper](https://arc.aiaa.org/doi/abs/10.2514/1.C038635)]
@@ -139,7 +196,7 @@ toc_icon: "gear"
 </details>
 </div>
 
-<div class="publication-entry" markdown="1">
+<div id="hessian-averaging" class="publication-entry" markdown="1">
 **Fast Finite-Sum Optimization via Cyclically-Sampled Hessian Averaging Methods** <br> _Thomas O'Leary-Roseberry and Raghu Bollapragada_ <br> *Mathematical Programming* (2026) [[MP Paper](https://link.springer.com/article/10.1007/s10107-026-02354-0)]
 <details class="bibtex-details" markdown="1">
 <summary>[<span>BibTeX</span>]</summary>
@@ -282,7 +339,7 @@ toc_icon: "gear"
 
 
 
-<div class="publication-entry" markdown="1">
+<div id="dino" class="publication-entry" markdown="1">
 **Derivative-Informed Neural Operator: An efficient framework for high-dimensional parametric derivative learning** <br> _Thomas O'Leary-Roseberry, Peng Chen, Umberto Villa and Omar Ghattas_ <br> *Journal of Computational Physics* (2024) [[JCP paper](https://www.sciencedirect.com/science/article/pii/S0021999123006502)] [[preprint](https://arxiv.org/abs/2206.10745)]
 <details class="bibtex-details" markdown="1">
 <summary>[<span>BibTeX</span>]</summary>

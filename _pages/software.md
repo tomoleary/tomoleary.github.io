@@ -19,7 +19,7 @@ A large part of my work involves the creation of new software tools to continue 
 
 ### [operator_learning_intro](https://github.com/dinoSciML/operator_learning_intro)
 
-operator_learning_intro is a tutorial repository introducing neural operators and operator learning for scientific machine learning. It collects approachable examples and teaching materials for learning the basic ideas behind data-driven approximation of maps between function spaces.
+This tutorial introduces neural operators through examples of learning maps between function spaces. For the mathematical formulation, see [derivative-informed operator learning](/research/#derivative-informed-neural-operators).
 
 *This tutorial is a bit of a stub now, I hope to expand it substantially soon*
 
@@ -42,7 +42,7 @@ SOUPy is a Python package for stochastic PDE-constrained optimization under high
 
 ### [hessianaveraging](https://github.com/tomoleary/hessianaveraging)
 
-hessianaveraging implements Hessian-averaged Newton methods for stochastic and finite-sum optimization in JAX. The code accompanies our work on Hessian averaging and adaptive gradient sampling for efficient second-order optimization.
+hessianaveraging implements Hessian-averaged Newton methods for stochastic and finite-sum optimization in JAX. The code accompanies our work on [Hessian averaging and adaptive gradient sampling](/research/#hessian-averaging) for efficient second-order optimization.
 
 ## Hobby Projects
 
@@ -59,3 +59,11 @@ AlphaFlow is a computational art and PDE visualization project for word-shaped c
 ### [MGPAncestry](https://github.com/tomoleary/MGPAncestry)
 
 MGPAncestry builds advisor-ancestry graphs from the Mathematics Genealogy Project. It scrapes and caches advisor lineages, exports reusable graph data, and renders DOT, PNG, PDF, or SVG ancestry diagrams with highlighted paths and shared ancestors.
+
+### [Ohio State Math Faculty Genealogy](https://osucompmath.github.io/math-genealogy/)
+
+This interactive graph lets you trace Ohio State mathematics faculty members' academic lineages and discover which advisors they share across research areas.
+
+### [Dead Shows Archive](https://deadshows.github.io/)
+
+Dead Shows Archive is an independent project that brings together concert recordings, song histories, and musician lineups to explore how the Grateful Dead's live performances evolved over three decades.
