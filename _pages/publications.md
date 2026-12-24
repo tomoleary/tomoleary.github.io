@@ -11,10 +11,14 @@ classes: publications-page
 
 ## Preprints
 
-<div class="publication-entry" markdown="1">
-**AMOR: Adaptive Modal Operator Refinement for Operator Learning on Arbitrary Meshes and Irregular 3D Geometries,** <br> _David Voderholzer, Leonard Vetter and Thomas O'Leary-Roseberry_ <br> Submitted [[preprint](https://arxiv.org/abs/2610.37485)]
-<details class="bibtex-details" markdown="1">
-<summary>[<span>BibTeX</span>]</summary>
+<div class="publication-entry publication-entry--with-image" markdown="1">
+<div class="publication-thumb">
+<img src="/assets/images/amor-rib-displacement-web.gif" width="640" height="176" alt="Aircraft rib bending under load and returning to its original shape. Color shows displacement magnitude." title="FEniCSx elasticity simulation on the AMOR mesh. Deformation magnified 300×. Color shows displacement magnitude." />
+</div>
+<div class="publication-citation" markdown="1">
+**AMOR: Adaptive Modal Operator Refinement for Operator Learning on Arbitrary Meshes and Irregular 3D Geometries,** <br> _David Voderholzer, Leonard Vetter and Thomas O'Leary-Roseberry_ <br> Submitted [[preprint](https://arxiv.org/abs/2610.37485)] <a href="#bibtex-voderholzer2026amor" class="bibtex-panel-toggle" data-bibtex-toggle="bibtex-voderholzer2026amor">[<span>BibTeX</span>]</a>
+</div>
+<div class="bibtex-panel" id="bibtex-voderholzer2026amor" hidden markdown="1">
 
 ```bibtex
 @misc{voderholzer2026amor,
@@ -27,7 +31,7 @@ classes: publications-page
 }
 ```
 
-</details>
+</div>
 </div>
 
 <div class="publication-entry" markdown="1">
