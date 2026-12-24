@@ -1,0 +1,13 @@
+<script>
+  function openLinkedTopic() {
+    const target = document.getElementById(location.hash.slice(1));
+    const topic = target && target.closest('.page-topic');
+    if (topic) {
+      topic.open = true;
+      target.scrollIntoView();
+    }
+  }
+
+  window.addEventListener('hashchange', openLinkedTopic);
+  openLinkedTopic();
+</script>

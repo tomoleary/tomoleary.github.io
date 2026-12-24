@@ -24,6 +24,7 @@ html {
 }
 
 .research-page .page,
+.software-page .page,
 .publications-page .page {
   padding-right: 0;
 
@@ -40,11 +41,11 @@ html {
   font-size: 0.9em;
 }
 
-.research-topic :is(h2, h3) {
+.page-topic :is(h2, h3) {
   scroll-margin-top: 1rem;
 }
 
-.research-topic {
+.page-topic {
   border-bottom: 1px solid $border-color;
   display: flow-root;
   scroll-margin-top: 1rem;

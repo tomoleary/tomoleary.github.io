@@ -35,7 +35,7 @@ classes: publications-page
 </div>
 
 <div class="publication-entry" markdown="1">
-**Structure-Preserving Dimension Reduction and Surrogates for Partially Linear Bayesian Inverse Problems,** <br> _Ziheng Zhang, Dingcheng Luo, Thomas O'Leary-Roseberry, Umberto Villa and Omar Ghattas_ <br> [[preprint](https://arxiv.org/abs/2610.30306)]
+**Structure-Preserving Dimension Reduction and Surrogates for Partially Linear Bayesian Inverse Problems,** <br> _Ziheng Zhang, Dingcheng Luo, Thomas O'Leary-Roseberry, Umberto Villa and Omar Ghattas_ <br> Submitted [[preprint](https://arxiv.org/abs/2610.30306)]
 <details class="bibtex-details" markdown="1">
 <summary>[<span>BibTeX</span>]</summary>
 
@@ -54,7 +54,7 @@ classes: publications-page
 </div>
 
 <div class="publication-entry" markdown="1">
-**Real-time inverse solutions via neural matrix operators,** <br> _Julie Pham, Thomas O'Leary-Roseberry, Omar Ghattas and Karen Willcox_ <br> [[preprint](https://arxiv.org/abs/2608.24833)]
+**Real-time inverse solutions via neural matrix operators,** <br> _Julie Pham, Thomas O'Leary-Roseberry, Omar Ghattas and Karen Willcox_ <br> Submitted [[preprint](https://arxiv.org/abs/2608.24833)]
 <details class="bibtex-details" markdown="1">
 <summary>[<span>BibTeX</span>]</summary>
 

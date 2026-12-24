@@ -31,14 +31,14 @@ author_profile: true
 
 I work at the intersection of numerical analysis, optimization, and scientific machine learning. I develop methods to infer physical properties from observations, predict how systems respond to changes, and optimize designs under uncertainty.
 
-<details class="research-topic" id="derivative-informed-neural-operators" markdown="1">
+<details class="page-topic" id="derivative-informed-neural-operators" markdown="1">
 <summary>Derivative-Informed Operator Learning</summary>
 
 {% include research/dino.md %}
 
 </details>
 
-<details class="research-topic" id="stochastic-optimization" markdown="1">
+<details class="page-topic" id="stochastic-optimization" markdown="1">
 <summary>Stochastic Optimization</summary>
 
 How much information do we need at each step of an optimization algorithm? I study this question for objectives defined by an expectation or a finite sum.
@@ -78,7 +78,7 @@ For large neural networks, our diagonally averaged Newton method (Dan) stores on
 
 </details>
 
-<details class="research-topic" id="inftyidic" markdown="1">
+<details class="page-topic" id="inftyidic" markdown="1">
 <summary>Integrated Digital Image Correlation</summary>
 
 <img src="/assets/images/deformation_schematic_v2.png" width="400" align="right" loading="lazy" alt="Schematic of a material specimen before and after deformation" />
@@ -113,16 +113,4 @@ The animations show how the same Bevo-shaped elastic modulus field is reconstruc
 
 </details>
 
-<script>
-  function openResearchTopic() {
-    const target = document.getElementById(location.hash.slice(1));
-    const topic = target && target.closest('.research-topic');
-    if (topic) {
-      topic.open = true;
-      target.scrollIntoView();
-    }
-  }
-
-  window.addEventListener('hashchange', openResearchTopic);
-  openResearchTopic();
-</script>
+{% include topic-links.html %}
