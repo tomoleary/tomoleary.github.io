@@ -38,7 +38,7 @@ author_profile: true
     </p>
 
     <p style="text-align: justify">
-    I combine numerical analysis, machine learning, and physical modeling to develop methods for inference, prediction, optimal design, and control. My work on <a href="/research/#derivative-informed-neural-operators">derivative-informed operator learning</a> focuses on systems governed by partial differential equations with high-dimensional uncertainty.
+    I develop numerical methods for inference, prediction, and optimization under uncertainty in complex physical systems. My research draws on numerical analysis, stochastic optimization, and scientific machine learning to tackle problems in which the unknowns are functions and each simulation is expensive. One approach I study is <a href="/research/#derivative-informed-neural-operators">derivative-informed operator learning</a>, which uses both the values and derivatives of a map between function spaces to learn an efficient approximation of that map.
     </p>
 
     <p style="text-align: justify">
