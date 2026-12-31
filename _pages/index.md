@@ -36,19 +36,6 @@ I develop numerical methods for inference, prediction, and optimization under un
 
 I earned my PhD in Computational Science, Engineering, and Mathematics at the <a href="https://www.oden.utexas.edu/">Oden Institute</a> at The University of Texas at Austin, advised by <a href="https://users.oden.utexas.edu/~omar/">Omar Ghattas</a> and <a href="https://heimbach.wordpress.com/">Patrick Heimbach</a>. I previously studied Engineering Mechanics and Mathematics at the University of Wisconsin&ndash;Madison.
 
-<h2 class="highlights">Research highlights <a href="/publications/">All publications &rarr;</a></h2>
-
-{% for item in site.data.highlights %}
-<article class="featured">
-  <img src="/assets/images/{{ item.image }}" alt="{{ item.alt }}" loading="lazy">
-  <div>
-    <h3><a href="/research/#{{ item.topic }}">{{ item.title }}</a></h3>
-    <p>{{ item.description }}</p>
-    <a href="{{ item.paper }}">{{ item.label }}</a>
-  </div>
-</article>
-{% endfor %}
-
 ## News
 
 <ul class="updates">
