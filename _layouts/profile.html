@@ -1,0 +1,55 @@
+---
+---
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  {% include head.html %}
+  {% include head/custom.html %}
+  <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}">
+  {% if page.classes == 'research-page' or page.classes == 'software-page' %}
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-AMS_CHTML"></script>
+  {% endif %}
+</head>
+<body class="academic {{ page.classes }}">
+  <a class="skip-main" href="#main-content">Skip to content</a>
+  <header class="site-bar">
+    <div class="frame">
+      <a class="wordmark" href="/"><img src="/assets/images/favicons/apple-touch-icon.png" alt="" width="29" height="29">{{ site.author.name }}</a>
+      <nav aria-label="Main">
+        {% for link in site.data.navigation.main %}
+          <a href="{{ link.url | relative_url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+  <div class="frame columns">
+    <aside aria-label="Contact information" class="contact">
+      <img class="portrait" src="{{ site.author.avatar }}" alt="{{ site.author.name }}" width="225" height="225">
+      <div>
+        <strong>Assistant Professor</strong>
+        <a class="affiliation" href="https://math.osu.edu/people/oleary-roseberry.1/">Department of Mathematics<br>The Ohio State University</a>
+        <div class="location"><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> {{ site.author.location }}</div>
+        <a href="mailto:{{ site.author.email }}"><i class="fa fa-fw fa-envelope-o" aria-hidden="true"></i> {{ site.author.email }}</a>
+      </div>
+      <div class="profiles">
+        <a href="https://scholar.google.com/citations?user=tEvw5mgAAAAJ"><i class="ai ai-fw ai-google-scholar" aria-hidden="true"></i> Google Scholar</a>
+        <a href="https://github.com/{{ site.author.github }}"><i class="fa fa-fw fa-github" aria-hidden="true"></i> GitHub</a>
+        <a href="https://arxiv.org/a/olearyroseberry_t_1.html"><i class="ai ai-fw ai-arxiv" aria-hidden="true"></i> arXiv</a>
+        <a href="https://orcid.org/0000-0002-8938-7074"><i class="ai ai-fw ai-orcid" aria-hidden="true"></i> ORCID</a>
+        <a href="https://www.researchgate.net/profile/Thomas-Oleary-Roseberry"><i class="ai ai-fw ai-researchgate" aria-hidden="true"></i> ResearchGate</a>
+        <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}"><i class="fa fa-fw fa-linkedin-square" aria-hidden="true"></i> LinkedIn</a>
+      </div>
+    </aside>
+    <main id="main-content" class="page__content">
+      <h1>{{ page.title }}</h1>
+      {{ content }}
+    </main>
+  </div>
+  <footer class="frame">
+    <span>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}</span>
+    <a href="/feed.xml">Feed</a>
+    <a href="#top">Back to top &uarr;</a>
+  </footer>
+  {% include analytics.html %}
+</body>
+</html>

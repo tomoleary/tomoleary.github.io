@@ -1,6 +1,6 @@
 ---
 title: "Software"
-layout: single
+layout: profile
 sitemap: true
 permalink: /software/
 author_profile: true

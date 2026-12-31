@@ -2,7 +2,7 @@
 title: "Research"
 seo_title: "Derivative-Informed Operator Learning & Optimization"
 description: "Research on derivative-informed operator learning (DIOL), derivative-informed neural operators (DINOs), stochastic optimization, Bayesian inversion, and digital image correlation."
-layout: single
+layout: profile
 classes: research-page
 sitemap: true
 permalink: /research/

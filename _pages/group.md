@@ -1,6 +1,6 @@
 ---
 title: "Group"
-layout: single
+layout: profile
 sitemap: true
 permalink: /group/
 author_profile: true

@@ -1,0 +1,23 @@
+- title: Shape optimization with neural operators
+  topic: derivative-informed-neural-operators
+  image: left_iter_streamlines.gif
+  alt: Streamlines around a changing obstacle
+  description: How does a small change in shape affect the flow around an object? We train neural operators to predict both the flow and its sensitivity to shape, then use those predictions to optimize designs under uncertainty.
+  paper: https://arxiv.org/abs/2603.03211
+  label: Preprint
+
+- title: Hessian averaging
+  topic: stochastic-optimization
+  image: CIFAR100comp.png
+  alt: Comparison of optimization methods on CIFAR-100
+  description: Computing a new Hessian at every step can make Newton’s method expensive. We reuse curvature information from earlier steps to improve accuracy while keeping the number of Hessian samples per step fixed.
+  paper: /publications/#hessian-averaging
+  label: Related publications
+
+- title: Inferring material properties from images
+  topic: inftyidic
+  image: longhorn_compression.gif
+  alt: Reconstruction of a spatially varying elastic modulus from a compression test
+  description: Where is a material stiff or compliant? We combine photographs of a loading test with an elasticity model to reconstruct how stiffness varies across the specimen.
+  paper: https://doi.org/10.1016/j.jcp.2026.115468
+  label: Journal of Computational Physics
