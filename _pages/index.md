@@ -40,7 +40,7 @@ I earned my PhD in Computational Science, Engineering, and Mathematics at the <a
 
 <ul class="updates">
   <li><time>Spring 2027</time><span markdown="span">I'll be co-teaching [MATH 8610](https://math.osu.edu/courses/math-8610): Variational and Geometric Methods in Optimization with Wonjun Lee at Ohio State.</span></li>
-  <li><time>December 2026</time><span markdown="span">I'm hiring a Visiting Assistant Professor in operator learning and computational mathematics at Ohio State, starting August 15, 2027. [View the ad on MathJobs](https://www.mathjobs.org/jobs/list/29761) or [apply through Ohio State](https://osu.wd1.myworkdayjobs.com/OSUCareers/job/Columbus-Campus/Visiting-Assistant-Professor_R164869).</span></li>
+  <li><time>December 2026</time><span markdown="span">I'm hiring a Visiting Assistant Professor in operator learning and computational mathematics at Ohio State, starting August 15, 2027. [View the ad on MathJobs](https://www.mathjobs.org/jobs/list/29761) or [apply through Ohio State](https://osu.wd1.myworkdayjobs.com/OSUCareers/job/Columbus-Campus/Visiting-Assistant-Professor_R164869).<br>EEO employer, veterans/disability</span></li>
   <li><time>September 2026</time><span markdown="span">I received an AFOSR Young Investigator Research Program (YIP) award for *Decision-Oriented Operator Learning for the Optimization and Inference of Complex Systems Modeled by PDEs*.</span></li>
 </ul>
 
